@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePlus | Hospital Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Care<span>Plus</span></a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#doctors">Doctors</a>
+                <a href="#services">Services</a>
+                <a href="#appointment">Appointment</a>
+            </div>
+
+            <a href="#appointment" class="nav-btn">Book Appointment</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tag">YOUR HEALTH, OUR PRIORITY</span>
+            <h1>Quality Healthcare<br>For A Better Life.</h1>
+            <p>
+                Find experienced doctors, explore our medical services
+                and book your hospital appointment easily.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#appointment" class="primary-btn">Book Appointment</a>
+                <a href="#doctors" class="secondary-btn">Meet Our Doctors</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>15+</h3>
+                    <p>Expert Doctors</p>
+                </div>
+                <div>
+                    <h3>10+</h3>
+                    <p>Medical Services</p>
+                </div>
+                <div>
+                    <h3>24/7</h3>
+                    <p>Patient Support</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=900"
+                alt="Professional doctor">
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="section" id="doctors">
+        <div class="section-heading">
+            <span class="tag">OUR SPECIALISTS</span>
+            <h2>Meet Our Doctors</h2>
+            <p>Experienced professionals dedicated to your health.</p>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="doctorSearch"
+                placeholder="Search doctor or specialization...">
+        </div>
+
+        <div class="doctor-grid" id="doctorGrid">
+
+            <div class="doctor-card" data-name="Dr. Rahul Sharma" data-specialty="Cardiologist">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500"
+                    alt="Dr Rahul">
+                <div class="doctor-info">
+                    <span class="specialty">Cardiologist</span>
+                    <h3>Dr. Rahul Sharma</h3>
+                    <p>8 Years Experience</p>
+                    <button class="doctor-btn" data-doctor="Dr. Rahul Sharma">Book Appointment</button>
+                </div>
+            </div>
+
+            <div class="doctor-card" data-name="Dr. Priya Mehta" data-specialty="Dermatologist">
+                <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500"
+                    alt="Dr Priya">
+                <div class="doctor-info">
+                    <span class="specialty">Dermatologist</span>
+                    <h3>Dr. Priya Mehta</h3>
+                    <p>6 Years Experience</p>
+                    <button class="doctor-btn" data-doctor="Dr. Priya Mehta">Book Appointment</button>
+                </div>
+            </div>
+
+            <div class="doctor-card" data-name="Dr. Amit Patel" data-specialty="Pediatrician">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500"
+                    alt="Dr Amit">
+                <div class="doctor-info">
+                    <span class="specialty">Pediatrician</span>
+                    <h3>Dr. Amit Patel</h3>
+                    <p>10 Years Experience</p>
+                    <button class="doctor-btn" data-doctor="Dr. Amit Patel">Book Appointment</button>
+                </div>
+            </div>
+
+            <div class="doctor-card" data-name="Dr. Sneha Desai" data-specialty="Neurologist">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=500"
+                    alt="Dr Sneha">
+                <div class="doctor-info">
+                    <span class="specialty">Neurologist</span>
+                    <h3>Dr. Sneha Desai</h3>
+                    <p>7 Years Experience</p>
+                    <button class="doctor-btn" data-doctor="Dr. Sneha Desai">Book Appointment</button>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noDoctors" class="empty-message" hidden>
+            No doctors found. Try another search.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-heading">
+            <span class="tag">WHAT WE OFFER</span>
+            <h2>Our Medical Services</h2>
+            <p>Complete healthcare services under one roof.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">♡</div>
+                <h3>Cardiology</h3>
+                <p>Expert care for heart health and cardiovascular conditions.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">✚</div>
+                <h3>General Medicine</h3>
+                <p>Medical consultations and routine health checkups.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">✿</div>
+                <h3>Dermatology</h3>
+                <p>Professional treatment for skin and hair conditions.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">⚕</div>
+                <h3>Pediatrics</h3>
+                <p>Specialized healthcare for infants and children.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">✧</div>
+                <h3>Neurology</h3>
+                <p>Diagnosis and care for brain and nervous system conditions.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">♡</div>
+                <h3>Emergency Care</h3>
+                <p>Emergency medical assistance and patient support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="section appointment-section" id="appointment">
+        <div class="section-heading">
+            <span class="tag">BOOK YOUR VISIT</span>
+            <h2>Book An Appointment</h2>
+            <p>Fill in your details to request a doctor appointment.</p>
+        </div>
+
+        <div class="appointment-container">
+            <form id="appointmentForm">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="patientName">Full Name</label>
+                        <input type="text" id="patientName"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="patientEmail">Email Address</label>
+                        <input type="email" id="patientEmail"
+                            placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="patientPhone">Phone Number</label>
+                        <input type="tel" id="patientPhone"
+                            placeholder="10-digit mobile number"
+                            pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="doctorSelect">Select Doctor</label>
+                        <select id="doctorSelect" required>
+                            <option value="">Choose a doctor</option>
+                            <option>Dr. Rahul Sharma</option>
+                            <option>Dr. Priya Mehta</option>
+                            <option>Dr. Amit Patel</option>
+                            <option>Dr. Sneha Desai</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="appointmentDate">Appointment Date</label>
+                        <input type="date" id="appointmentDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Appointment Time</label>
+                        <select id="appointmentTime" required>
+                            <option value="">Choose a time</option>
+                            <option>09:00 AM</option>
+                            <option>10:00 AM</option>
+                            <option>11:00 AM</option>
+                            <option>12:00 PM</option>
+                            <option>02:00 PM</option>
+                            <option>03:00 PM</option>
+                            <option>04:00 PM</option>
+                            <option>05:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="patientMessage">Additional Message</label>
+                    <textarea id="patientMessage"
+                        placeholder="Describe your concern (optional)"
+                        rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Confirm Appointment
+                </button>
+            </form>
+
+            <div id="confirmation" class="confirmation" hidden>
+                <div class="success-icon">✓</div>
+                <h3>Appointment Request Submitted!</h3>
+                <p id="confirmationDetails"></p>
+                <button type="button" id="newBooking" class="primary-btn">
+                    Book Another Appointment
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Care<span>Plus</span></h2>
+        <p>Your health is our priority.</p>
+        <p class="copyright">
+            © 2026 CarePlus Hospital. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
